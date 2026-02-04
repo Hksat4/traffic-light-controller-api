@@ -1,0 +1,5 @@
+com/example/trafficlight/service/SequenceValidatorTest.class
+com/example/trafficlight/domain/ConflictPolicyTest.class
+com/example/trafficlight/api/IntersectionControllerIT.class
+com/example/trafficlight/service/FakeTimeProvider.class
+com/example/trafficlight/service/IntersectionRuntimeTest.class

@@ -1,0 +1,12 @@
+server:
+  port: 8888
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+traffic:
+  tick-interval-ms: 100
+  history-max-events: 10000
